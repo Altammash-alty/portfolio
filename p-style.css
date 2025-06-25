@@ -1,0 +1,326 @@
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;  
+    
+    
+}
+body {
+  background: #E2E2E2 !important;
+  color: black;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+body.dark-mode {
+  background: #000 !important;
+  color: #E2E2E2;
+}
+
+#light, #dark {
+  width: 2rem;
+  height: 2rem;
+}
+
+#dark {
+  display: none;
+}
+
+
+
+h1 , h2 , h3 , h4, h5 , h6 , #img {
+  user-select: none;        
+  -webkit-user-select: none; 
+  
+  
+}
+
+
+
+.main-content {
+    width: 90vh;
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.main-content h1 {
+    font-family: Papyrus, fantasy;
+    cursor: pointer;
+}
+
+#image {
+    position: absolute;
+    width: 20rem;
+    height: 20rem;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+#center-image { 
+    width: 100%;
+  max-width: 1024px;
+  height: auto;
+    display: block;
+     background: transparent;
+     transition: 0.4s ease;
+
+}
+#top-left-image{
+    width: 100%;
+  max-width: 1024px;
+  height: auto;
+   display: block;
+     background: transparent;
+     transition: 0.4s ease;
+
+}
+#top-right-image{
+     width: 100%;
+  max-width: 1024px;
+  height: auto;
+   display: block;
+     background: transparent;
+     transition: 0.4s ease;
+}
+#bottom-right-image{
+     width: 100%;
+  max-width: 1024px;
+  height: auto;
+    display: block;
+     background: transparent;
+     transition: 0.4s ease;
+}
+#bottom-left-image{
+     width: 100%;
+  max-width: 1024px;
+  height: auto;
+  display: block;
+     background: transparent;
+     transition: 0.4s ease;
+
+}
+
+.toggle{
+    position: absolute;
+    width: 60px;
+    height: 34px;
+    display: inline-block;
+    z-index: 15;
+    bottom:7%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    
+}
+
+#toggle {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+#toggle_span{
+    position: absolute;
+      cursor: pointer;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: #ccc;
+      transition: 0.4s;
+      border-radius: 34px;
+      
+}
+#toggle_span::before {
+    position: absolute;
+      content: "";
+      height: 26px; width: 26px;
+      left: 4px;
+      bottom: 4px;
+      background-color: white;
+      transition: 0.4s;
+      border-radius: 50%;
+
+}
+input:checked + #toggle_span{
+    background-color: black;
+}
+input:checked + #toggle_span:before {
+      transform: translateX(26px);
+    }
+
+
+
+.toggle-label{
+    position:absolute;
+    z-index: 15;
+    bottom : 5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+}
+#light{
+    position: absolute;
+    width: 2rem;
+    height: 2rem;
+    z-index: 17;
+}
+#dark{
+    position: absolute;
+    display: none;
+    width: 1rem;
+    height: 1rem;
+    z-index: 16;
+}
+
+    
+    
+
+.About, .Projects, .Skills, .Contact {
+    width: 15vh;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    border: 1px solid black;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); 
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+
+
+.About { top: 0; left: 0; border-bottom-right-radius: 100%; }
+.Projects { bottom: 0; left: 0; border-top-right-radius: 100%; }
+.Skills { top: 0; right: 0; border-bottom-left-radius: 100%; }
+.Contact { bottom: 0; right: 0; border-top-left-radius: 100%; }
+
+.About:hover, .Skills:hover, .Projects:hover, .Contact:hover {
+    background-color: #D6E5F0; 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+
+.About h4, .Projects h4, .Skills h4, .Contact h4 {
+    margin: 0;
+    font-size: medium;
+    font-weight: 500;
+    font-family:Papyrus, fantasy;
+    background: transparent;       
+    transition: all 0.7s ease;
+    
+}
+
+
+.About h4 { transform: rotate(-45deg); margin-bottom: 25px; margin-right: 10px; }
+.Projects h4 { transform: rotate(45deg); margin-top: 25px; }
+.Skills h4 { transform: rotate(45deg); margin-bottom: 25px; margin-right: 10px; }
+.Contact h4 { transform: rotate(-45deg); margin-top: 25px; }
+
+.About:hover h4, .Projects:hover h4, .Skills:hover h4, .Contact:hover h4 {
+    background-color: #D6E5F0;
+    color: black; 
+}
+
+#About {
+    position: absolute;
+    z-index: 10;
+    width: 50vh;
+    height:60vh;
+    background: black;
+    color: white;    
+    border-radius: 10px;
+    text-align: center;
+    top: 20vh;
+    left: 15vh;
+    display: none;
+    transition: all 0.5s ease-out;
+}
+
+#Project-1 , #Project-2 , #Project-3 {
+    position: absolute;
+    z-index: 10;
+    background: black;
+    color: white;    
+    border-radius: 10px;
+    text-align: center;
+    display: none;
+    
+}
+#Project-1 {
+    width : 20vh;
+    height: 20vh;
+   
+   top:45vh;
+   left: 5vh;
+
+    
+ }
+#Project-2{
+    width : 20vh;
+    height: 20vh;
+  
+   top:60vh;
+   left: 30vh;
+    
+}
+#Project-3{
+      width : 20vh;
+    height: 20vh;
+   
+   top:70vh;
+   left: 55vh;
+    
+}
+#Skills{
+    position: absolute;
+    z-index: 10;
+    width: 50vh;
+    height:60vh;
+    background: black;
+    color: white;    
+    border-radius: 10px;
+    text-align: center;
+    top: 20vh;
+    right: 15vh;
+    display: none;
+    transition: all 0.5s ease-out;
+}
+
+#contact{
+    display: flex;
+    justify-content:space-evenly;
+    align-items:center;
+    position: absolute;
+    z-index: 10;
+    width: 25vh;
+    height:7vh;
+    background: black;
+    color: white;    
+    border-radius: 50px;
+    text-align: center;
+    top: 80%;
+    right: 10%;
+    transition: all 0.5s ease-out;
+   user-select: none;
+   display: none;
+
+}
+
+
+.insta , .linkedin , .github {
+  cursor:pointer;
+  color: inherit;
+  text-decoration: none;
+    
+}
+#insta , #linkedin , #github{
+    
+    height:1.5rem;
+    width: 1.5rem;
+}
